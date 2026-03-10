@@ -1,0 +1,55 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #a0c6eb;
+}
+
+.contact-form {
+  width: 320px;
+  margin: 250px auto;
+  padding: 24px;
+  background: #33a3c5;
+  border-radius: 20px;
+}
+
+.contact-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.contact-form p {
+    text-align: center;
+    display: block;
+    margin-top: 6px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #555;
+}
+
+.contact-form input {
+  width: 90%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #f3f0f0;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background: #233b8a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
